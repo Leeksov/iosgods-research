@@ -20,12 +20,18 @@ included in this repo.
   patch engine: static in-place IPA patch (BRK-cave trampoline, +2 load
   commands, runtime-filled redirect slot) and the dylib's Mach-VM patch
   appliers (`mach_vm_region → vm_protect(R|W|COPY) → vm_write → restore`).
+- [`igods_igsecret.md`](docs/igods_igsecret.md) — the IGSecret
+  encrypted-record subsystem: `EncStr` layout, the AES-128-CBC core
+  (`IGSecret_decrypt` / `keyForSlot` / `deriveKey`), the 43 decrypt
+  thunks, and the patch / anti-tamper / config usage map.
 
 ### recon/
 Clean-room reconstructions rebuilt from the decompiled pseudocode.
 - [`igods_static_inline_hook.c`](recon/igods_static_inline_hook.c) — the
   runtime patch engine (EncStr decrypt, the Mach-VM write primitive, the
   page-batched applier, install/restore, arm64 redirect codegen).
+- [`igods_igsecret.c`](recon/igods_igsecret.c) — the IGSecret crypto core
+  (`IGSecret_decrypt` / `keyForSlot` / `deriveKey`).
 
 ### maps/
 Obfuscated → real-name mappings (recovered by structural fingerprint
