@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# IDA databases / binaries — never commit reversed binaries or IDBs
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.dylib
+*.deb
+
+# scratch
+/tmp/
+*.tmp

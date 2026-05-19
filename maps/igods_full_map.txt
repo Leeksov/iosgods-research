@@ -1,0 +1,1089 @@
+iGods framework full map: SimCityBuildIt.dylib (obfuscated) -> real names
+Reference: Homescapes.dylib (unobfuscated). 66 classes, 604 methods, 235 ivars.
+==============================================================================
+
+### APAlertController   (obf: WVpHwJxMUrPwSZjuR)
+  -- ivars --
+    +8    FDEIGOQGLyXWWZos                 -> _alertController                 @"UIAlertController"
+    +16   UWbKOP                           -> _title                           @"NSString"
+    +24   RMZnLDzJ                         -> _message                         @"NSString"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[VWuKenhSdQZMMSi            VWuKenhSdQZMMSi                         ] -> alertController
+    -[rqhSfboVu                  rqhSfboVu                               ] -> coreSetup
+    -[isBeingPresented           isBeingPresented                        ] -> isBeingPresented
+    -[message                    message                                 ] -> message
+    -[setTitle:                  setTitle:                               ] -> setAlertController:
+    -[setMessage:                setMessage:                             ] -> setTitle:
+    -[title                      title                                   ] -> title
+
+### APAlertInputController   (obf: rkQCgPVKlEcLNzQFBgsNHw)
+  -- methods --
+    -[rqhSfboVu                  rqhSfboVu                               ] -> coreSetup
+
+### APAnnouncement   (obf: qsZEdyHqPoLlbv)
+  -- ivars --
+    +8    UWbKOP                           -> _title                           @"NSString"
+    +16   RMZnLDzJ                         -> _message                         @"NSString"
+    +24   yqxzBfYO                         -> _buttons                         @"NSArray"
+    +32   pmhWDpUQeit                      -> _identifier                      @"NSNumber"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[buttons                    buttons                                 ] -> buttons
+    -[identifier                 identifier                              ] -> identifier
+    -[initWithDictionary:        initWithDictionary:                     ] -> initWithDictionary:
+    -[message                    message                                 ] -> message
+    -[setIdentifier:             setIdentifier:                          ] -> setIdentifier:
+    -[setMessage:                setMessage:                             ] -> setMessage:
+    -[setTitle:                  setTitle:                               ] -> setTitle:
+    -[title                      title                                   ] -> title
+
+### APAnnouncementChecker   (obf: bFMIYeHJzWBcKnvcdJGcH)
+  -- methods --
+    +[BugmmObuagUTDBObbHxyq      BugmmObuagUTDBObbHxyq                   ] -> silencedAnnouncements
+
+### APAnnouncementManager   (obf: jetQjLAmPAbmqlyEMWsJT)
+  -- methods --
+    +[activate                   activate                                ] -> activate  ?
+
+### APColorModifier   (obf: naFGBnYZkvHZCXG)
+  -- ivars --
+    +8    hXzXyLhBxXImoOfO                 -> _useObfuscations                 B
+    +9    ilqKVYflflyPpPQNMzoPNSPPGfDZd    -> _showedSignatureNotFoundAlert    B
+    +16   iNjzstPY                         -> _address                         @"IGSecretInt"
+    +24   WSPJxBgJcWl                      -> _featureKey                      @"NSString"
+    +32   pmhWDpUQeit                      -> _identifier                      @"NSString"
+    +40   cXQUGfBZcFJfmsV                  -> _signatureTitle                  @"NSString"
+    +48   qWaZnlhYkWmvkBr                  -> _signatureState                  q
+    +56   iasyBjFIFxTJdQakTBZLsgnOOZ       -> _signatureResolvedCallback       @?
+    +64   XBnQzxLlLC                       -> _patchData                       @"IGSecretData"
+    +72   OZMvcZyoKaFeC                    -> _originalData                    @"NSData"
+    +80   rMWVsxOlgeUvMo                   -> _lazySignature                   @"APStyleKitUtilities"
+    +88   azfhMxXVj                        -> _cacheKey                        @"NSString"
+    +96   zFbpdGnqlVWym                    -> _signatureKey                    @"NSString"
+    +104  EvopAsKUFLdxN                    -> _cachedOffset                    Q
+    +112  LQBBuJDvDFSHKT                   -> _cachedAddress                   *
+  -- methods --
+    +[XhlyUEShjGJIFChhFJiv       XhlyUEShjGJIFChhFJiv                    ] -> msHookMemoryFunction
+    +[queue                      queue                                   ] -> queue
+    +[aZTzIReLzIb                aZTzIReLzIb                             ] -> queueWrites
+    +[pUsGfFRSeqiKGuSVebY        pUsGfFRSeqiKGuSVebY                     ] -> supportMsHookMemory
+    +[QuUAUqgZwAt                QuUAUqgZwAt                             ] -> writesQueue
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[address                    address                                 ] -> address
+    -[iojpHLRfAA                 iojpHLRfAA                              ] -> applyPatch
+    -[dDwULVFM                   dDwULVFM                                ] -> cacheKey
+    -[cTlYRpblQifeB              cTlYRpblQifeB                           ] -> cachedAddress
+    -[EWxzvbZKGSqg               EWxzvbZKGSqg                            ] -> cachedOffset
+    -[description                description                             ] -> description
+    -[mYKwfXPnMq                 mYKwfXPnMq                              ] -> featureKey
+    -[identifier                 identifier                              ] -> identifier
+    -[iJhwfjXszBIva              iJhwfjXszBIva                           ] -> lazySignature
+    -[HjBVexyOJdvu               HjBVexyOJdvu                            ] -> originalData
+    -[FmpjxRYKY                  FmpjxRYKY                               ] -> patchData
+    -[CGuBhKtZTyasEbnRkuh        CGuBhKtZTyasEbnRkuh                     ] -> queueableApplyPatch
+    -[NQVNwjaoZJpExskvyVpD       NQVNwjaoZJpExskvyVpD                    ] -> queueableRevertPatch
+    -[oStKatGhDNNlvkuPEKRhuSs    oStKatGhDNNlvkuPEKRhuSs                 ] -> resolveSignatureAndSave  ?
+    -[RQTcfZYcxRt                RQTcfZYcxRt                             ] -> revertPatch
+    -[QpWscHPwBMfVBIGY           QpWscHPwBMfVBIGY                        ] -> saveOriginalData
+    -[setIdentifier:             setIdentifier:                          ] -> setIdentifier:  ?
+    -[mqpFQIzeXYsXaTiCBOCvBfJlzE mqpFQIzeXYsXaTiCBOCvBfJlzE              ] -> showSignatureNotFoundAlert
+    -[hqkEqyAwYRfbKRTNfFwtYZuOZV hqkEqyAwYRfbKRTNfFwtYZuOZVBO            ] -> showedSignatureNotFoundAlert
+    -[GhYfbOvkrChl               GhYfbOvkrChl                            ] -> signatureKey
+    -[jYdRwEWBfBcONdyPUsjpjKzWq  jYdRwEWBfBcONdyPUsjpjKzWq               ] -> signatureResolvedCallback
+    -[DsXqQOXoJADggK             DsXqQOXoJADggK                          ] -> signatureState
+    -[KlhZeHVrAloAUc             KlhZeHVrAloAUc                          ] -> signatureTitle
+    -[OqjCyHdJlhgxekp            OqjCyHdJlhgxekp                         ] -> useObfuscations
+
+### APCustomPatchCell   (obf: JIRsdUJleepPLHeQH)
+  -- ivars --
+    +104  SuzFyBlCnlvCZTA                  -> _interfaceWidth                  I
+    +112  text                             -> text                             @"NSString"
+    +120  YnaBXpwKFEQmPDz                  -> _stickyDelegate                  @"<APStickyTextFieldDelegate>"
+    +128  amIkQrfzEjBStMCQlMpNRaKrGSbct    -> _stickyTextFieldInputDelegate    @"<APStickyTextFieldInputDelegate>"
+    +136  FDEIGOQGLyXWWZos                 -> _alertController                 @"APAlertInputController"
+    +144  pIhagZaz                         -> _patcher                         @"APColorModifier"
+    +152  UWbKOP                           -> _title                           @"NSString"
+    +160  MzTRYOdnRswXuOBNH                -> _patchDescription                @"NSString"
+    +168  vNOnBAspoxVYFeZdu                -> _offsetDifference                @"NSNumber"
+    +176  tbgSrZ                           -> _label                           @"UILabel"
+    +184  TKKdSReVPFNy                     -> _offsetField                     @"UIKeyTextField"
+    +192  lkkYecfxgHz                      -> _patchField                      @"UIKeyTextField"
+    +200  TOtCTjAflDcPDguG                 -> _titleTapGesture                 @"UITapGestureRecognizer"
+  -- methods --
+    +[height                     height                                  ] -> height
+    +[LITsWzjcWFMBIaeX           LITsWzjcWFMBIaeX                        ] -> patchesByKey
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[wjcxTLGopTwrffTzyp         wjcxTLGopTwrffTzyp                      ] -> addTitleTapGesture
+    -[VWuKenhSdQZMMSi            VWuKenhSdQZMMSi                         ] -> alertController
+    -[iojpHLRfAA                 iojpHLRfAA                              ] -> applyPatch
+    -[NZjgbpI                    NZjgbpI                                 ] -> cellKey
+    -[currentOffset              currentOffset                           ] -> currentOffset
+    -[JlPKOsesMuXU               JlPKOsesMuXU                            ] -> currentPatch
+    -[YximZHyBvtgFE              YximZHyBvtgFE                           ] -> drawCheckMark
+    -[uGsGMpVINVs                uGsGMpVINVs                             ] -> fieldsSetup
+    -[gestureRecognizer:shouldRe gestureRecognizer:shouldReceiveTouch:   ] -> gestureRecognizer:shouldReceiveTouch:
+    -[TqWAbfwyZSvGrc             TqWAbfwyZSvGrc                          ] -> interfaceSetup
+    -[uHwrCSKOtNbbwH             uHwrCSKOtNbbwH                          ] -> interfaceWidth
+    -[TpXPLZBiUGzvIAEuQb         TpXPLZBiUGzvIAEuQb                      ] -> label
+    -[VpeRTrQFdQ                 VpeRTrQFdQ                              ] -> labelSetup
+    -[LSZNvjjYTywXGUa            LSZNvjjYTywXGUa                         ] -> loadMemoryPatch  ?
+    -[dnKwRTVcWTSNpFQk           dnKwRTVcWTSNpFQk                        ] -> offsetDifference
+    -[label                      label                                   ] -> offsetField
+    -[EHtSUxkud                  EHtSUxkud                               ] -> offsetKey
+    -[VBRWsbqhekbcCqGL           VBRWsbqhekbcCqGL                        ] -> patchDescription
+    -[ghzKUTJEqHT                ghzKUTJEqHT                             ] -> patchField
+    -[bosgZzEABBse               bosgZzEABBse                            ] -> patchForCell
+    -[muhRkRRc                   muhRkRRc                                ] -> patchKey
+    -[fcbndva                    fcbndva                                 ] -> patcher
+    -[IxXKAygRNfRcyvWWdmyZWZk    IxXKAygRNfRcyvWWdmyZWZk                 ] -> promptUserForTitleInput  ?
+    -[jQAKhzromjGQGRFMg          jQAKhzromjGQGRFMg                       ] -> saveMemoryPatcher
+    -[RGbkBLNwiOOf               RGbkBLNwiOOf                            ] -> saveSettings
+    -[ErjYGPsbwGW                ErjYGPsbwGW                             ] -> savedOffset
+    -[lgqEearYOt                 lgqEearYOt                              ] -> savedPatch
+    -[GhgdPWzjUL                 GhgdPWzjUL                              ] -> savedTitle
+    -[setTitle:                  setTitle:                               ] -> setAlertController:
+    -[setLabel:                  setLabel:                               ] -> setPatcher:
+    -[setText:                   setText:                                ] -> setText:
+    -[vxECFgXmSIUzwU             vxECFgXmSIUzwU                          ] -> stickyDelegate
+    -[IINpfvchoOBKxEUroLSzuNgsxW IINpfvchoOBKxEUroLSzuNgsxWWE            ] -> stickyTextFieldInputDelegate
+    -[text                       text                                    ] -> text
+    -[title                      title                                   ] -> title
+    -[poldvdwq                   poldvdwq                                ] -> titleKey
+    -[jthWEyVyGd                 jthWEyVyGd                              ] -> titleTapGesture
+
+### APDebug   (obf: KJFpRyG)
+  -- methods --
+    +[dcmraPvxb                  dcmraPvxb                               ] -> hookSleep  ?
+    +[CyTeUUVOzGQCobInfWOeLvgx   CyTeUUVOzGQCobInfWOeLvgx                ] -> stopCheckingForVMAddress
+
+### APHookException   (obf: uZQVKXSHCgBOOHS)
+  -- ivars --
+    +40   cpIkdU                           -> _error                           @"NSError"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[JAQQniLNLAtLxidBiyejYbYgFj JAQQniLNLAtLxidBiyejYbYgFj              ] -> breakpointHookLimitReached
+    -[error                      error                                   ] -> error
+    -[setError:                  setError:                               ] -> setError:
+
+### APHookManager   (obf: sILmvRGbiejIP)
+  -- ivars --
+    +8    ALomHs                           -> _hooks                           @"NSDictionary"
+  -- methods --
+    +[queue                      queue                                   ] -> queue
+    +[sharedInstance             sharedInstance                          ] -> sharedInstance
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[zgujs                      zgujs                                   ] -> hooks
+
+### APHoverButtonViewController   (obf: gklgVenORfpjjJjwPtNljJhwEii)
+  -- ivars --
+    +8    opObHHSZHLNa                     -> _contentView                     @"UIView"
+    +16   NbQdkiHOYV                       -> _innerView                       @"UIView"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[gSBzdTBDoYhKvonWo          gSBzdTBDoYhKvonWo                       ] -> addExampleContent
+    -[contentView                contentView                             ] -> contentView
+    -[initWithNibName:bundle:    initWithNibName:bundle:                 ] -> initWithNibName:bundle:
+    -[ilmNpXrau                  ilmNpXrau                               ] -> innerView
+    -[setContentView:            setContentView:                         ] -> setContentView:
+    -[BKNeSnuVMdXOrLsF           BKNeSnuVMdXOrLsF                        ] -> setUpContentView
+    -[shouldAutorotate           shouldAutorotate                        ] -> shouldAutorotate
+    -[supportedInterfaceOrientat supportedInterfaceOrientations          ] -> supportedInterfaceOrientations
+    -[ribvujxxdWnPXXoofgAPWO     ribvujxxdWnPXXoofgAPWO                  ] -> updateContentViewFrame
+    -[viewDidLoad                viewDidLoad                             ] -> viewDidLoad
+
+### APHoverButtonWindow   (obf: GSheclfIYKBTYuBIqkd)
+  -- ivars --
+    +8    BcXwqXp                          -> _hiding                          B
+    +9    gIdCuKJSUDdsoWJtKCYhuH           -> _hasFirstHideTriggered           B
+    +12   lXWwCplmkubbpUEX                 -> _disableAutoHide                 i
+    +16   yOuIyHynnFjsmFMqi                -> _activationButton                @"APHoverButton"
+    +24   uVWcVZxiPvfKeLthZoILKmqIaJe      -> _activationButtonFrameProxy      @"UIView"
+    +32   aaTUkIKmuFxNYGLJ                 -> _lastInteraction                 @"NSDate"
+    +40   uDvwUAayFFIJAoz                  -> _viewController                  @"APHoverButtonViewController"
+    +48   XMZtRvZUJxNdGIpyWea              -> _initialOrientation              q
+  -- methods --
+    +[hide                       hide                                    ] -> hide
+    +[instance                   instance                                ] -> instance
+    +[XBXHtSxlpXQP               XBXHtSxlpXQP                            ] -> screenBounds
+    +[NrssdTxIawfyBun            NrssdTxIawfyBun                         ] -> shouldBeVisible
+    +[OZlUFkKrUQRfVbhxXOpZH      OZlUFkKrUQRfVbhxXOpZH                   ] -> shouldNudgeOnNextSnap
+    +[show                       show                                    ] -> show
+    +[bGfHrPthhHugin             bGfHrPthhHugin                          ] -> showMainThread
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[_canAffectStatusBarAppeara _canAffectStatusBarAppearance           ] -> _canAffectStatusBarAppearance
+    -[biThefQWSUhkNhKC           biThefQWSUhkNhKC                        ] -> activationButton
+    -[IdiyhGUosiMgTsflhaESTXqVdo IdiyhGUosiMgTsflhaESTXqVdo              ] -> activationButtonFrameProxy
+    -[babjiqnqs                  babjiqnqs                               ] -> addButton
+    -[UnEXTpGRyqgbAv             UnEXTpGRyqgbAv                          ] -> addDragGesture
+    -[KYuiNcUIpHBoWtJnMZv        KYuiNcUIpHBoWtJnMZv                     ] -> addLongPressGesture
+    -[cqiNuuIbbxsln              cqiNuuIbbxsln                           ] -> addTapGesture
+    -[UwMqamaUVlrVWOOXsqYTvISYYE UwMqamaUVlrVWOOXsqYTvISYYEpHR           ] -> animateButtonActiveZoomUp
+    -[ZxQCQcFrsdKdyltvdmlgJlHkp  ZxQCQcFrsdKdyltvdmlgJlHkp               ] -> animateButtonInactiveZoomDown
+    -[pccRkvWBGhCJQpOBHK         pccRkvWBGhCJQpOBHK                      ] -> animateButtonShake
+    -[MDnkBocnikATUJqZxXZrAWeEwe MDnkBocnikATUJqZxXZrAWeEweY             ] -> animateToPartiallyOffScreen
+    -[UbhSobUaSJJRLwiQ           UbhSobUaSJJRLwiQ                        ] -> animationOptions
+    -[ELhHWqsZnp                 ELhHWqsZnp                              ] -> buttonTapped  ?
+    -[eHvGkOHSOboS               eHvGkOHSOboS                            ] -> cancelHiding
+    -[BlktocRKvRwrtDfXCa         BlktocRKvRwrtDfXCa                      ] -> checkForInactivity
+    -[pTjHeAkBEVM                pTjHeAkBEVM                             ] -> closestEdge
+    -[SPPdwmQiWikWFjxCHXKBUm     SPPdwmQiWikWFjxCHXKBUm                  ] -> deviceHasDimanicIsland
+    -[nLKPVIPqWnCMXzv            nLKPVIPqWnCMXzv                         ] -> disableAutoHide
+    -[bAcIqUSLXUQRqIchIAi        bAcIqUSLXUQRqIchIAi                     ] -> hasFirstHideTriggered
+    -[GPDLQY                     GPDLQY                                  ] -> hiding
+    -[hitTest:withEvent:         hitTest:withEvent:                      ] -> hitTest:withEvent:
+    -[init                       init                                    ] -> init
+    -[fTXotrLXjPjZpTtPUH         fTXotrLXjPjZpTtPUH                      ] -> initialOrientation
+    -[ZlIMgtgXaxmJJEC            ZlIMgtgXaxmJJEC                         ] -> lastInteraction
+    -[layoutSubviews             layoutSubviews                          ] -> layoutSubviews
+    -[QmANoklyNsszKVc            QmANoklyNsszKVc                         ] -> offScreenCenter
+    -[RnDMNLpUeCUxOsNtmRvjjplj   RnDMNLpUeCUxOsNtmRvjjplj                ] -> setButtonInActivateState
+    -[OgIlZrerAuMW               OgIlZrerAuMW                            ] -> setTransform
+    -[MMEejOmHTkJVQbdBJChyKHddH  MMEejOmHTkJVQbdBJChyKHddH               ] -> subscribeToRotationEvents
+    -[szqkfdYtwess               szqkfdYtwess                            ] -> updateLayout
+    -[viewController             viewController                          ] -> viewController
+
+### APInstructionSubstitution   (obf: IRSiUZcChtgEDVEhRusYFDQiH)
+  -- ivars --
+    +8    WPkKUPkuWtoy                     -> _patchFailed                     B
+    +16   KomEHL                           -> _patch                           @"APColorModifier"
+    +24   VCsSnaWMfI                       -> _codePatch                       @"IGCodePatch"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[address                    address                                 ] -> address
+    -[cvHPe                      cvHPe                                   ] -> apply  ?
+    -[CMvlZdnso                  CMvlZdnso                               ] -> codePatch
+    -[wPoMt                      wPoMt                                   ] -> patch
+    -[grMXoAQJyZY                grMXoAQJyZY                             ] -> patchFailed
+    -[cpeDDX                     cpeDDX                                  ] -> revert  ?
+
+### APInstructionSubstitutionManager   (obf: HYXioIqwQgDcQDavfqGvdVTeHikyuCVU)
+  -- ivars --
+    +8    vGYzUFpQl                        -> _strategy                        @"IGObfuscationStrategy"
+    +16   vhqNQbNtqOlRCZQaTGZ              -> _keyedSubstitutions              @"NSMutableDictionary"
+    +24   HzZnyoTRurKRA                    -> _codeSwappers                    @"NSMutableDictionary"
+  -- methods --
+    +[sharedInstance             sharedInstance                          ] -> sharedInstance
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[ocdZrguwIhnn               ocdZrguwIhnn                            ] -> codeSwappers
+    -[init                       init                                    ] -> init
+    -[bCWvAFYiHauleGVckJ         bCWvAFYiHauleGVckJ                      ] -> keyedSubstitutions
+    -[TBABcPuL                   TBABcPuL                                ] -> strategy
+
+### APMemoryItem   (obf: sMdcPAaXeUJY)
+  -- ivars --
+    +8    iNjzstPY                         -> _address                         ^v
+  -- methods --
+    -[address                    address                                 ] -> address
+    -[isEqual:                   isEqual:                                ] -> isEqual:
+
+### APMemoryRange   (obf: vtwIvTAlgtgUt)
+  -- ivars --
+    +8    iNjzstPY                         -> _address                         Q
+    +16   NKkDB                            -> _size                            Q
+  -- methods --
+    -[address                    address                                 ] -> address
+    -[setSize:                   setSize:                                ] -> setAddress:
+    -[size                       size                                    ] -> size
+
+### APMemorySearch   (obf: WzfLQigfVyoUWX)
+  -- ivars --
+    +8    pmhWDpUQeit                      -> _identifier                      @"NSString"
+    +16   DFTeNkeJZNifDAyrh                -> _totalSearchSpace                q
+    +24   skyOaKjPzIHNQc                   -> _spaceSearched                   q
+  -- methods --
+    +[queue                      queue                                   ] -> queue
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[identifier                 identifier                              ] -> identifier
+    -[KzEwLOJdBCCPwHffWh         KzEwLOJdBCCPwHffWh                      ] -> sendProgressUpdate  ?
+    -[setIdentifier:             setIdentifier:                          ] -> setIdentifier:
+    -[MLyTKlgsPoIAe              MLyTKlgsPoIAe                           ] -> spaceSearched
+    -[wiwsHidGwHdmgMdi           wiwsHidGwHdmgMdi                        ] -> totalSearchSpace
+
+### APMemorySearchResults   (obf: bceRKXWoLeQRiVIFxURAv)
+  -- ivars --
+    +8    lRgxFn                           -> _items                           @"NSArray"
+    +16   arSgq                            -> _type                            Q
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[count                      count                                   ] -> count
+    -[description                description                             ] -> description
+    -[items                      items                                   ] -> items
+    -[type                       type                                    ] -> type
+
+### APMemoryUtilities   (obf: JnmxMWLtcsEZkHzlG)
+
+### APMenu   (obf: stPtPi)
+  -- ivars --
+    +8    XY                               -> sv                               @"UIBetterScrollView"
+    +16   MKMK                             -> head                             @"UIView"
+    +24   FssU                             -> foot                             @"UIView"
+    +32   SLIVIITtfiCF                     -> headerOrigin                     f
+    +36   IrkQIYLJoQqH                     -> footerOrigin                     f
+    +40   sHRaBAHFNBfbpk                   -> scrollPosition                   d
+    +48   ezrNcAvXskRSOAIGcyem             -> INTERFACE_MAXTOGGLES             I
+    +52   CahwZpYZLRcuPwlPlIsM             -> INTERFACE_MAX_HEIGHT             I
+    +56   hhLkXxLgQScNteq                  -> INTERFACE_WIDTH                  I
+    +64   SNxiLgfWV                        -> apCredits                        @"NSString"
+    +72   nQOEyZYV                         -> _apTitle                         @"NSString"
+    +80   zQDYR                            -> apURL                            @"NSString"
+    +88   lyzVvEgUZCkCGWRMqyRazEe          -> _enableExtraObfuscation          B
+    +89   eFsdIKkLp                        -> _safeMode                        B
+    +90   djyulXLqktNK                     -> _firstLaunch                     B
+    +92   KhRHYqZLUmjORkppBvbBEZVen        -> _obfuscationCountPerPatch        i
+    +96   czpslVCoSbPcBbqJwjcPhzyWVVWqPxOdIhL -> _obfuscationMemoryPageCountPerPatch i
+    +100  OLVgAYGQHxxAKGCPXxVkzgCNOzrbzS   -> _extraObfuscationCountPerPatch   i
+    +104  DitXfwTbPrfEKWCWHxuExIUlYB       -> _buttonCellTapHandlerIndex       i
+    +112  eDr                              -> _mv                              @"UIView"
+    +120  MhqIQS                           -> _theme                           @"UIColor"
+    +128  JyNxJcvftepNIKRlLQsLFwb          -> _sharingIconBorderColor          @"UIColor"
+    +136  fqDSyOX                          -> _apLogo                          @"NSString"
+    +144  xLKJoYQx                         -> _gesture                         q
+    +152  wZgylnMESHZgdq                   -> _onFirstLaunch                   @?
+    +160  RDxgrucsHYClbLWqnwq              -> _socialShareMessage              @"NSString"
+    +168  TUyDBIWmPkw                      -> _shadowView                      @"UIView"
+    +176  UsiSkkTy                         -> _patches                         @"NSMutableArray"
+    +184  qitlzQnpHzGiJ                    -> _patchObjects                    @"NSArray"
+    +192  CvqubjAEXFnOO                    -> _windowCenter                    @"NSValue"
+    +200  YbqcUq                           -> _alert                           @"APAlertController"
+    +208  fSWlJXGMohVskWexzwpddzXIcr       -> _stickyTextFieldController       @"APStickyTextFieldController"
+    +216  CvFDfNMmRUZbufS                  -> _lastAlertShown                  @"NSDate"
+    +224  hJJKsUcTNkiVfjfzJkPKRnoRkUwrqvUGQD -> _identifierForLastTriggeredHandler @"NSString"
+    +232  RCMlmrgCxtee                     -> _validations                     @"NSDictionary"
+    +240  mMRBudTGMNDSaYsBySnVVoB          -> _currentPatchValidation          @?
+    +248  NfKOOspJfEsWblaarQclQJ           -> _buttonCellTapHandlers           @"NSDictionary"
+  -- methods --
+    +[PHRgQgTwUxgxHLGChN         PHRgQgTwUxgxHLGChN                      ] -> isVipUser  ?
+    +[load                       load                                    ] -> load
+    +[KjluzQRNzGUV               KjluzQRNzGUV                            ] -> onMenuAppear
+    +[ohifFySjakDOseshIYf        ohifFySjakDOseshIYf                     ] -> prepareToDetectHook
+    +[sharedInstance             sharedInstance                          ] -> sharedInstance
+    +[fMIcGrpjykRX               fMIcGrpjykRX                            ] -> showVipAlert
+    +[wlRDmLEumjbOmLIt           wlRDmLEumjbOmLIt                        ] -> targetImageIndex
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[pQVhIxlzDgnZCXmOiOmEIxuOIB pQVhIxlzDgnZCXmOiOmEIxuOIBxqIVtiU       ] -> alert
+    -[animationDidStop:finished: animationDidStop:finished:              ] -> animationDidStop:finished:
+    -[theme                      theme                                   ] -> apLogo
+    -[taActEEYdKjmQLHQuJYzaRizfW taActEEYdKjmQLHQuJYzaRizfWjmSFUGLu      ] -> buttonCellTapHandlerIndex
+    -[rkGbugRMufncbHHmWrQLxt     rkGbugRMufncbHHmWrQLxt                  ] -> buttonCellTapHandlers
+    -[cFEpbbM                    cFEpbbM                                 ] -> currentPatchValidation
+    -[YzhkZeHkEUayNzoXSkXTCGRroB YzhkZeHkEUayNzoXSkXTCGRroBeJm           ] -> enableExtraObfuscation
+    -[VwPlGeuQxEUnTMo            VwPlGeuQxEUnTMo                         ] -> enableHWBPHooks
+    -[FXYBXMaWuqh                FXYBXMaWuqh                             ] -> enableObfuscation
+    -[EMqDkpuJZuBTcpYFlvvxru     EMqDkpuJZuBTcpYFlvvxru                  ] -> extraObfuscationCountPerPatch
+    -[KZbXFLyVuuQ                KZbXFLyVuuQ                             ] -> firstLaunch
+    -[djfTvqzk                   djfTvqzk                                ] -> gesture
+    -[gestureRecognizer:shouldRe gestureRecognizer:shouldReceiveTouch:   ] -> gestureRecognizer:shouldReceiveTouch:
+    -[RWMELmHKrgUBun             RWMELmHKrgUBun                          ] -> handleGestures
+    -[iDWGvNwhKqEp               iDWGvNwhKqEp                            ] -> identifierForLastTriggeredHandler
+    -[init                       init                                    ] -> init
+    -[irROvaaYWLrId              irROvaaYWLrId                           ] -> lastAlertShown
+    -[FvmKBsxhdQQswEJJd          FvmKBsxhdQQswEJJd                       ] -> methodsWereHooked
+    -[HdiHAuDEkJqRRzAEJyuTbkfDhE HdiHAuDEkJqRRzAEJyuTbkfDhE              ] -> mv
+    -[nFaBsZrYNxvBQyCgUgNkHkmWHV nFaBsZrYNxvBQyCgUgNkHkmWHVwSUhlNX       ] -> obfuscationCountPerPatch
+    -[ZSluzmVgFZUppURpCk         ZSluzmVgFZUppURpCk                      ] -> obfuscationMemoryPageCountPerPatch
+    -[WKFEzSjTxt                 WKFEzSjTxt                              ] -> onFirstLaunch
+    -[oHGFLrUkdDPZRcRIhmImgYorF  oHGFLrUkdDPZRcRIhmImgYorF               ] -> patchObjects
+    -[zGeEqSMHavBJZC             zGeEqSMHavBJZC                          ] -> patches
+    -[vbFxlJZHyjKHsz             vbFxlJZHyjKHsz                          ] -> preparePatches
+    -[nTvVVDemGWUT               nTvVVDemGWUT                            ] -> roundCorners
+    -[MILtiv                     MILtiv                                  ] -> safeMode
+    -[doVdIsctLpwviCesmB         doVdIsctLpwviCesmB                      ] -> saveWindowPosition
+    -[scrollViewDidEndDecelerati scrollViewDidEndDecelerating:           ] -> scrollViewDidEndDecelerating:
+    -[scrollViewDidEndDragging:w scrollViewDidEndDragging:willDecelerate:] -> scrollViewDidEndDragging:willDecelerate:
+    -[scrollViewDidScroll:       scrollViewDidScroll:                    ] -> scrollViewDidScroll:
+    -[xsfCBOLoQHOBLLXe           xsfCBOLoQHOBLLXe                        ] -> setDefaultTarget
+    -[setTheme:                  setTheme:                               ] -> setMv:
+    -[besHnRKZgVmLqO             besHnRKZgVmLqO                          ] -> setUpInterface
+    -[BWVdQCnBTSMaWHcctRAGNM     BWVdQCnBTSMaWHcctRAGNM                  ] -> shadowView
+    -[GJFBmFnDuIRzzGhWmIvzW      GJFBmFnDuIRzzGhWmIvzW                   ] -> sharingIconBorderColor
+    -[ZCwxlUOVmIPuWpu            ZCwxlUOVmIPuWpu                         ] -> shouldShowAlert
+    -[YmpAlsOsTqjxHfomqfeofNnVpq YmpAlsOsTqjxHfomqfeofNnVpqVyePnaYRmLXArqhnrDEKhLMxWJMThmvfXmKKwBxoWqzDOFIerIwPxitEt] -> showAlertAboutResolvingSignature  ?
+    -[uLcEsPNXWpVeNqCLKUyEwOjrUU uLcEsPNXWpVeNqCLKUyEwOjrUUjFsOHfoAaxEiUkFTWsjVLPicwLakSlEnZMCgbPjgntuwaDycUgSJpBjdfVMtyQMjf] -> showAlertBreakpointHookLimitReached  ?
+    -[DJBCZHIAW                  DJBCZHIAW                               ] -> showAlertCheatLimitReached
+    -[OeKFtxZjATF                OeKFtxZjATF                             ] -> showCredits  ?
+    -[UYRGKtjM                   UYRGKtjM                                ] -> showEnableJITPopup
+    -[qZYIVepANSJscNOgexEdECDH   qZYIVepANSJscNOgexEdECDH                ] -> socialShareMessage
+    -[bqMLkgjuGAE                bqMLkgjuGAE                             ] -> stickyTextFieldController
+    -[wlRDmLEumjbOmLIt           wlRDmLEumjbOmLIt                        ] -> targetImageIndex
+    -[FKOSshQrwttihzq            FKOSshQrwttihzq                         ] -> targetImageName
+    -[ROCmlfKzYgvGIxDau          ROCmlfKzYgvGIxDau                       ] -> tearDownInterface
+    -[textFieldShouldReturn:     textFieldShouldReturn:                  ] -> textFieldDidEndEditing:
+    -[textFieldDidEndEditing:    textFieldDidEndEditing:                 ] -> textFieldShouldReturn:
+    -[KMIlbFCMBFLRkUMryJTxTZnwsX KMIlbFCMBFLRkUMryJTxTZnwsXCz            ] -> theme
+    -[kDVoUtaUYXSy               kDVoUtaUYXSy                            ] -> validations
+    -[NjMuU                      NjMuU                                   ] -> windowCenter
+
+### APPanGestureRecognizer   (obf: YNikuvjPIzwjTHbdkPCcQe)
+  -- ivars --
+    +8    pWSjbMTqBLG                      -> _firstTouch                      @"UITouch"
+    +16   rJdiLMfmhuLDlTwpbkj              -> _firstTouchLocation              {CGPoint="x"d"y"d}
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[htpsRwdWca                 htpsRwdWca                              ] -> firstTouch
+    -[aJCOTcFRfkBvzeqqnc         aJCOTcFRfkBvzeqqnc                      ] -> firstTouchLocation
+    -[reset                      reset                                   ] -> reset
+    -[touchesBegan:withEvent:    touchesBegan:withEvent:                 ] -> touchesBegan:withEvent:
+    -[touchesCancelled:withEvent touchesCancelled:withEvent:             ] -> touchesCancelled:withEvent:
+    -[touchesEnded:withEvent:    touchesEnded:withEvent:                 ] -> touchesEnded:withEvent:
+    -[touchesMoved:withEvent:    touchesMoved:withEvent:                 ] -> touchesMoved:withEvent:
+
+### APPatch   (obf: fKsCxYo)
+  -- ivars --
+    +8    stPweMVVjNBgKJRMle               -> _resolvedSignature               B
+    +9    KenGBAfGiZqCfQNsF                -> _signatureSuccess                B
+    +10   tGPlXJE                          -> _active                          B
+    +12   oUmBUlFdAfQcssSsqbvfZYzhyq       -> _percentageTrackGroupIndex       i
+    +16   RjitKksbtKvumdTMxkZPSGHKJJYhOCb  -> _totalPercentageTrackGroupCount  i
+    +24   WSPJxBgJcWl                      -> _featureKey                      @"NSString"
+    +32   pmhWDpUQeit                      -> _identifier                      @"NSString"
+    +40   iasyBjFIFxTJdQakTBZLsgnOOZ       -> _signatureResolvedCallback       @?
+    +48   arSgq                            -> _type                            Q
+    +56   PLtanVdkbqtGg                    -> _architecture                    Q
+    +64   ORmWveNbL                        -> _hexValue                        @"IGSecretData"
+    +72   dcSxYdP                          -> _offset                          @"IGSecretInt"
+    +80   UEKobknipvTZbcwS                 -> _targetImageName                 @"NSString"
+    +88   xkqRYRHrmc                       -> _signature                       @"IGSecretString"
+    +96   pVlUmIdxBrEPlEuI                 -> _occurrenceIndex                 Q
+    +104  mavaqMATkfwPpn                   -> _bytesDistance                   @"NSNumber"
+    +112  pIhagZaz                         -> _patcher                         @"APColorModifier"
+    +120  CLzgCAeoqV                       -> _onResolve                       @?
+    +128  RWVRJw                           -> _range                           Q
+    +136  xRAEapUqDpuHXulO                 -> _relativeAddress                 ^v
+    +144  bnyjKQHCplyqDhbv                 -> _searchDirection                 Q
+    +152  NXzWZbiZFIfVnoCT                 -> _subpatchManager                 @"APSubpatchManager"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[active                     active                                  ] -> active
+    -[architecture               architecture                            ] -> architecture
+    -[FKOSshQrwttihzq            FKOSshQrwttihzq                         ] -> bytesDistance
+    -[mYKwfXPnMq                 mYKwfXPnMq                              ] -> featureKey
+    -[QBfxwRXgyQvyUszUmWsdC      QBfxwRXgyQvyUszUmWsdC                   ] -> hexValue
+    -[identifier                 identifier                              ] -> identifier
+    -[UOLVrOpVFuScoyV            UOLVrOpVFuScoyV                         ] -> occurrenceIndex
+    -[rbVDOmmFIZUzLrsnxywa       rbVDOmmFIZUzLrsnxywa                    ] -> offset
+    -[leaaYTEhBFywV              leaaYTEhBFywV                           ] -> onResolve
+    -[signature                  signature                               ] -> patcher
+    -[HAMEjZywJwzsjZEVEorkYGUCp  HAMEjZywJwzsjZEVEorkYGUCp               ] -> percentageTrackGroupIndex
+    -[QkzlHynSaekQSFquRQqiCsNQ   QkzlHynSaekQSFquRQqiCsNQ                ] -> prefetchSignatureAddress  ?
+    -[range                      range                                   ] -> range
+    -[fktPdxGsOvvgmSmw           fktPdxGsOvvgmSmw                        ] -> relativeAddress
+    -[qrMaOyaardtGCZwl           qrMaOyaardtGCZwl                        ] -> resolveSignature
+    -[bQGKObzcFgCWsYYPk          bQGKObzcFgCWsYYPk                       ] -> resolvedSignature  ?
+    -[cpeDDX                     cpeDDX                                  ] -> revert
+    -[searchDirection            searchDirection                         ] -> searchDirection
+    -[setActive:                 setActive:                              ] -> setArchitecture:
+    -[setIdentifier:             setIdentifier:                          ] -> setFeatureKey:
+    -[setSignature:              setSignature:                           ] -> setHexValue:
+    -[setOffset:                 setOffset:                              ] -> setIdentifier:
+    -[setRange:                  setRange:                               ] -> setOccurrenceIndex:
+    -[setSearchDirection:        setSearchDirection:                     ] -> setRange:
+    -[setType:                   setType:                                ] -> setType:
+    -[nFOyEsODLiTcnLHXDmLTRmvSXQ nFOyEsODLiTcnLHXDmLTRmvSXQPXjCAy        ] -> shouldApplyToCurrentArchitecture
+    -[offset                     offset                                  ] -> signature
+    -[bGkErilOxYXmJwp            bGkErilOxYXmJwp                         ] -> signatureLookup
+    -[jYdRwEWBfBcONdyPUsjpjKzWq  jYdRwEWBfBcONdyPUsjpjKzWq               ] -> signatureResolvedCallback
+    -[AHkTiOuVanTzvRjJ           AHkTiOuVanTzvRjJ                        ] -> signatureSuccess  ?
+    -[fcbndva                    fcbndva                                 ] -> subpatchManager
+    -[PEnUyONt                   PEnUyONt                                ] -> targetImageName
+    -[YBVGtNskSgQmnpbxLBhTAKAIKE YBVGtNskSgQmnpbxLBhTAKAIKEfRZh          ] -> totalPercentageTrackGroupCount
+    -[type                       type                                    ] -> type
+    -[PpYZc                      PpYZc                                   ] -> write
+    -[IcZTUyletWFHLP             IcZTUyletWFHLP                          ] -> writeAsync  ?
+    -[zFjoGRncJIx                zFjoGRncJIx                             ] -> writeOffset
+
+### APPatchGroup   (obf: rDRGfsbrenKk)
+  -- ivars --
+    +160  UsiSkkTy                         -> _patches                         @"NSArray"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[cFEpbbM                    cFEpbbM                                 ] -> patches
+    -[AHkTiOuVanTzvRjJ           AHkTiOuVanTzvRjJ                        ] -> resolveSignature
+    -[ypFGSXdJrwooZOz            ypFGSXdJrwooZOz                         ] -> resolvedAddress
+    -[type                       type                                    ] -> resolvedSignature
+    -[PpYZc                      PpYZc                                   ] -> revert
+    -[setIdentifier:             setIdentifier:                          ] -> setIdentifier:
+    -[qrMaOyaardtGCZwl           qrMaOyaardtGCZwl                        ] -> signatureSuccess
+    -[cpeDDX                     cpeDDX                                  ] -> type
+    -[bQGKObzcFgCWsYYPk          bQGKObzcFgCWsYYPk                       ] -> write
+    -[tdCdsPsElb                 tdCdsPsElb                              ] -> writeAsync
+
+### APPatchedAddress   (obf: JAOjVGbJnMBNFeWR)
+  -- ivars --
+    +8    tGPlXJE                          -> _active                          B
+    +16   pIhagZaz                         -> _patcher                         @"APColorModifier"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[active                     active                                  ] -> active
+    -[RQTcfZYcxRt                RQTcfZYcxRt                             ] -> applyPatch  ?
+    -[fcbndva                    fcbndva                                 ] -> patcher
+    -[iojpHLRfAA                 iojpHLRfAA                              ] -> revertPatch  ?
+    -[setActive:                 setActive:                              ] -> setActive:  ?
+
+### APPatchedGroup   (obf: irFmlgYysBnPYE)
+  -- ivars --
+    +8    tGPlXJE                          -> _active                          B
+    +16   UsiSkkTy                         -> _patches                         @"NSArray"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[active                     active                                  ] -> active
+    -[iojpHLRfAA                 iojpHLRfAA                              ] -> applyPatch
+    -[cFEpbbM                    cFEpbbM                                 ] -> patches
+    -[RQTcfZYcxRt                RQTcfZYcxRt                             ] -> revertPatch
+    -[setActive:                 setActive:                              ] -> setActive:  ?
+
+### APPreferenceTrackingViewController   (obf: cxuWzXQlVutixtZmrRwEPKMRpvBiFrmSDu)
+  -- methods --
+    -[childViewControllerForHome childViewControllerForHomeIndicatorAutoHidden] -> childViewControllerForHomeIndicatorAutoHidden  ?
+    -[childViewControllerForScre childViewControllerForScreenEdgesDeferringSystemGestures] -> childViewControllerForScreenEdgesDeferringSystemGestures  ?
+    -[childViewControllerForStat childViewControllerForStatusBarHidden   ] -> childViewControllerForStatusBarHidden  ?
+    -[childViewControllerForStat childViewControllerForStatusBarStyle    ] -> childViewControllerForStatusBarStyle  ?
+    -[XoWmeUkvoKjNLWlqZiwHAyTMAz XoWmeUkvoKjNLWlqZiwHAyTMAzRYxiaiycUYmYoeMBHwlFlQ] -> orig_preferredScreenEdgesDeferringSystemGestures
+    -[iyccJFStUCUtWLgrlcHbdXIfdE iyccJFStUCUtWLgrlcHbdXIfdEtC            ] -> orig_preferredStatusBarStyle
+    -[ePTcYajqmaubXItouWstWjvLrY ePTcYajqmaubXItouWstWjvLrYmCusbEqqq     ] -> orig_prefersHomeIndicatorAutoHidden
+    -[jLlinitAobEWCtRjNlgijaJEAz jLlinitAobEWCtRjNlgijaJEAzh             ] -> orig_prefersStatusBarHidden
+    -[btPzlYYtjLnLpaqIVAWFogERrs btPzlYYtjLnLpaqIVAWFogERrsHkDMB         ] -> preferenceViewControllerTracker
+    -[preferredScreenEdgesDeferr preferredScreenEdgesDeferringSystemGestures] -> preferredScreenEdgesDeferringSystemGestures
+    -[preferredStatusBarStyle    preferredStatusBarStyle                 ] -> preferredStatusBarStyle
+    -[prefersHomeIndicatorAutoHi prefersHomeIndicatorAutoHidden          ] -> prefersHomeIndicatorAutoHidden
+    -[prefersStatusBarHidden     prefersStatusBarHidden                  ] -> prefersStatusBarHidden
+
+### APPreferenceViewControllerTracker   (obf: wUgWMTBgxHCgjGbbQcUoYNKDlkgnFkjOy)
+  -- ivars --
+    +8    YyYAuNIgCPyFyq                   -> _trackedWindow                   @"UIWindow"
+    +16   gpNjYUqrxfTaZYrKrmLzBQy          -> _trackingViewController          @"UIViewController"
+    +24   qhHBvxFnABG                      -> isObserving                      B
+    +32   HmVFZlSjegZwLcvHagMyrg           -> _trackedViewController           @"UIViewController"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[dealloc                    dealloc                                 ] -> dealloc
+    -[MCjsrlbpoDoryyJejM         MCjsrlbpoDoryyJejM                      ] -> findTrackingWindow
+    -[observeValueForKeyPath:ofO observeValueForKeyPath:ofObject:change:context:] -> observeValueForKeyPath:ofObject:change:context:
+    -[stopTracking               stopTracking                            ] -> stopTracking
+    -[IXcLFfzJdVnwgsswpZtcg      IXcLFfzJdVnwgsswpZtcg                   ] -> trackedViewController
+
+### APShareButton   (obf: radzknNLSoCkB)
+  -- ivars --
+    +8    xXoXRglGbTuF                     -> _borderColor                     @"UIColor"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[borderColor                borderColor                             ] -> borderColor
+    -[drawRect:                  drawRect:                               ] -> drawRect:
+    -[init                       init                                    ] -> init
+    -[setBorderColor:            setBorderColor:                         ] -> setBorderColor:
+
+### APSignatureManager   (obf: PINpWbbPJlaNSVpINV)
+  -- methods --
+    +[queue                      queue                                   ] -> queue
+
+### APSocial   (obf: IubyjzQr)
+  -- methods --
+    +[OkSPgmVFdyUZfLP            OkSPgmVFdyUZfLP                         ] -> checkIfNeedsUpdate
+    +[TarBafrbbtuqFWquIn         TarBafrbbtuqFWquIn                      ] -> facebookUsername
+    +[load                       load                                    ] -> load
+    +[eFoJJVazVObTbGcH           eFoJJVazVObTbGcH                        ] -> twitterUsername
+    +[IrAlkSqkNTNIr              IrAlkSqkNTNIr                           ] -> updateSocials
+
+### APStickyTextFieldBar   (obf: zMmdSLGZtyqjxiuSnlCE)
+  -- ivars --
+    +8    HFPVAGFkeeBy                     -> _coordinator                     @"NgPseudoInputAccessoryViewCoordinator"
+    +16   nVshiVjEhA                       -> _textField                       @"UITextField"
+    +24   LuTPTyJcG                        -> _delegate                        @"<APStickyTextFieldBarDelegate>"
+    +32   ufqwQXxbuTm                      -> _doneButton                      @"UIButton"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[NxnZbsEHrCM                NxnZbsEHrCM                             ] -> coordinator
+    -[delegate                   delegate                                ] -> delegate
+    -[uHPkXybNge                 uHPkXybNge                              ] -> doneButton
+    -[initWithFrame:             initWithFrame:                          ] -> initWithFrame:
+    -[inputAccessoryView         inputAccessoryView                      ] -> inputAccessoryView  ?
+    -[layoutSubviews             layoutSubviews                          ] -> layoutSubviews
+    -[qKhiQtXyEAKrlQJ            qKhiQtXyEAKrlQJ                         ] -> layoutTextField
+    -[setDelegate:               setDelegate:                            ] -> setDelegate:
+    -[besHnRKZgVmLqO             besHnRKZgVmLqO                          ] -> setUpInterface
+    -[rlKjZnKOONMFya             rlKjZnKOONMFya                          ] -> setUpTextField
+    -[hIFIxvsYk                  hIFIxvsYk                               ] -> textField
+    -[textField:shouldChangeChar textField:shouldChangeCharactersInRange:replacementString:] -> textField:shouldChangeCharactersInRange:replacementString:
+    -[textFieldDidEndEditing:    textFieldDidEndEditing:                 ] -> textFieldDidEndEditing:
+    -[textFieldShouldReturn:     textFieldShouldReturn:                  ] -> textFieldShouldReturn:
+
+### APStickyTextFieldController   (obf: BBaqCEgajYjONiGpPrMxtRYxdzk)
+  -- ivars --
+    +8    HFPVAGFkeeBy                     -> _coordinator                     @"NgPseudoInputAccessoryViewCoordinator"
+    +16   iIQxCgisAOEmeZVYS                -> _currentTextField                @"<APStickyTextFieldTarget>"
+    +24   VHJUpfJhwAexPMROMQM              -> _stickyTextFieldBar              @"APStickyTextFieldBar"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[NxnZbsEHrCM                NxnZbsEHrCM                             ] -> coordinator
+    -[awAiDGWXetJDakmJ           awAiDGWXetJDakmJ                        ] -> currentTextField
+    -[dealloc                    dealloc                                 ] -> dealloc
+    -[init                       init                                    ] -> init
+    -[MKVFmpymKXsWDpiz           MKVFmpymKXsWDpiz                        ] -> setUpCoordinator  ?
+    -[MgjcoIZswCHaCaFgk          MgjcoIZswCHaCaFgk                       ] -> setUpTextFieldBar
+    -[RDvODaSJfgbLMnwKAQ         RDvODaSJfgbLMnwKAQ                      ] -> stickyTextFieldBar
+    -[oafiYUMAapdIRedDmLIORFCAel oafiYUMAapdIRedDmLIORFCAel              ] -> subscribeToKeyboardTracker  ?
+    -[textField:shouldChangeChar textField:shouldChangeCharactersInRange:replacementString:] -> textField:shouldChangeCharactersInRange:replacementString:  ?
+    -[textFieldShouldReturn:     textFieldShouldReturn:                  ] -> textFieldDidEndEditing:  ?
+    -[textFieldDidEndEditing:    textFieldDidEndEditing:                 ] -> textFieldShouldReturn:  ?
+    -[efQgjJleUinzPvYSbpohBBtdgb efQgjJleUinzPvYSbpohBBtdgbZseR          ] -> unsubscribeFromKeyboardTracker
+    -[wIsTShSiFUkgYECAKfzXXjfjko wIsTShSiFUkgYECAKfzXXjfjkokHKdDcrnMYi   ] -> updateTextFieldBarInWindowAsNecessary
+
+### APStyleKit   (obf: PQdZayrEPJ)
+  -- methods --
+    +[initialize                 initialize                              ] -> initialize
+
+### APStyleKitUtilities   (obf: kEsmPnZjNQHxQYVVDix)
+  -- ivars --
+    +8    vTYXEjGxU                        -> _distance                        i
+    +12   oUmBUlFdAfQcssSsqbvfZYzhyq       -> _percentageTrackGroupIndex       i
+    +16   RjitKksbtKvumdTMxkZPSGHKJJYhOCb  -> _totalPercentageTrackGroupCount  i
+    +24   fUogO                            -> _data                            @"NSData"
+    +32   viZvOeBtqhGtTfyVhciqdv           -> _targetOccurrenceIndex           Q
+    +40   xRAEapUqDpuHXulO                 -> _relativeAddress                 ^v
+    +48   RWVRJw                           -> _range                           Q
+    +56   bnyjKQHCplyqDhbv                 -> _searchDirection                 Q
+    +64   UJhQzZmVDnVMRetZdcN              -> _progressIdentifier              @"NSString"
+    +72   DFTeNkeJZNifDAyrh                -> _totalSearchSpace                Q
+    +80   skyOaKjPzIHNQc                   -> _spaceSearched                   Q
+    +88   ZhymN                            -> _mask                            @"NSArray"
+    +96   RSywDETs                         -> _rawMask                         *
+    +104  UURkkBuHCaVAuAyAEIUFccm          -> _currentOccurrenceIndex          Q
+  -- methods --
+    +[kSOyeZFrTrhOyAHtqh         kSOyeZFrTrhOyAHtqh                      ] -> cacheDictionaryKey
+    +[bekQcgVbhpgqoErya          bekQcgVbhpgqoErya                       ] -> currentAppVersion
+    +[wlRDmLEumjbOmLIt           wlRDmLEumjbOmLIt                        ] -> targetImageIndex  ?
+    +[CrgGXQyYJnxrzohwJOMqP      CrgGXQyYJnxrzohwJOMqP                   ] -> uniqueIDForExecutable
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[lzneyXiEpIxpXmFlbnleyF     lzneyXiEpIxpXmFlbnleyF                  ] -> currentOccurrenceIndex
+    -[data                       data                                    ] -> data
+    -[dealloc                    dealloc                                 ] -> dealloc
+    -[distance                   distance                                ] -> distance
+    -[ECOYrjyiAQUBQgPckEogpoeiSE ECOYrjyiAQUBQgPckEogpoeiSEf             ] -> findMemoryAddress
+    -[wrdcUtEOxL                 wrdcUtEOxL                              ] -> findOffset
+    -[mask                       mask                                    ] -> mask
+    -[HAMEjZywJwzsjZEVEorkYGUCp  HAMEjZywJwzsjZEVEorkYGUCp               ] -> percentageTrackGroupIndex
+    -[NItPhWuemqCkNZyKFP         NItPhWuemqCkNZyKFP                      ] -> progressIdentifier
+    -[range                      range                                   ] -> range
+    -[RrMBxdKvpwAj               RrMBxdKvpwAj                            ] -> rawMask
+    -[CkPztdoslZVexPnyQcZSSuWYS  CkPztdoslZVexPnyQcZSSuWYS               ] -> relativeAddress
+    -[searchDirection            searchDirection                         ] -> searchDirection
+    -[KzEwLOJdBCCPwHffWh         KzEwLOJdBCCPwHffWh                      ] -> sendProgressUpdate
+    -[setData:                   setData:                                ] -> setData:
+    -[setSearchDirection:        setSearchDirection:                     ] -> setDistance:
+    -[setMask:                   setMask:                                ] -> setProgressIdentifier:
+    -[setRange:                  setRange:                               ] -> setTargetOccurrenceIndex:
+    -[MLyTKlgsPoIAe              MLyTKlgsPoIAe                           ] -> spaceSearched
+    -[NBQPGSXiOKkcueRndmHNu      NBQPGSXiOKkcueRndmHNu                   ] -> targetOccurrenceIndex
+    -[YBVGtNskSgQmnpbxLBhTAKAIKE YBVGtNskSgQmnpbxLBhTAKAIKEfRZh          ] -> totalPercentageTrackGroupCount
+    -[wiwsHidGwHdmgMdi           wiwsHidGwHdmgMdi                        ] -> totalSearchSpace
+
+### APSubpatchManager   (obf: JROJJfgsCBdUmdByf)
+  -- ivars --
+    +8    UsiSkkTy                         -> _patches                         @"NSArray"
+    +16   xRAEapUqDpuHXulO                 -> _relativeAddress                 ^v
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[cFEpbbM                    cFEpbbM                                 ] -> patches
+    -[HWlvlSRrYFtBxEz            HWlvlSRrYFtBxEz                         ] -> relativeAddress
+
+### APTheme   (obf: kYVyyoh)
+  -- methods --
+    +[baseColor                  baseColor                               ] -> baseColor
+    +[matNVqdBhpI                matNVqdBhpI                             ] -> cellBackground
+    +[YgOxPAJiOWDsmNofqb         YgOxPAJiOWDsmNofqb                      ] -> footerBackground
+    +[QDKTWCCnlCWid              QDKTWCCnlCWid                           ] -> hairlineColor
+    +[aYkQVQhDKYxWvNCDt          aYkQVQhDKYxWvNCDt                       ] -> headerBackground
+    +[bfelIEBWlkZdrgm            bfelIEBWlkZdrgm                         ] -> headerShadowColor
+    +[xJrsndUAQGctkO             xJrsndUAQGctkO                          ] -> isDarkTheme
+    +[ZQQXurtABKJLmvxz           ZQQXurtABKJLmvxz                        ] -> keySliderThumbTintColor
+    +[RmpRFrBkbOvaTVGhlqOwTyx    RmpRFrBkbOvaTVGhlqOwTyx                 ] -> keySliderTickColor
+    +[VBMTfsjQGieYCCSQ           VBMTfsjQGieYCCSQ                        ] -> keySliderTintColor
+    +[FMGuTijjcociTy             FMGuTijjcociTy                          ] -> menuBackground
+    +[textColor                  textColor                               ] -> menuShadowColor
+    +[placeholderTextColor       placeholderTextColor                    ] -> placeholderTextColor
+    +[setTextColor:              setTextColor:                           ] -> setBaseColor:
+    +[CsxnPPqIXdQXlFMnyL         CsxnPPqIXdQXlFMnyL                      ] -> textColor
+    +[tDbuAkBRuewYiUdHea         tDbuAkBRuewYiUdHea                      ] -> textFieldTintColor
+
+### APTwitterShare   (obf: PjSDkpaqlfnkjG)
+  -- methods --
+    +[openURL:                   openURL:                                ] -> openURL:
+
+### APUrlRequest   (obf: RmoFsqezKTJr)
+  -- methods --
+    +[sharedInstance             sharedInstance                          ] -> sharedInstance
+    -[URLSession:didReceiveChall URLSession:didReceiveChallenge:completionHandler:] -> URLSession:didReceiveChallenge:completionHandler:
+
+### APValidation   (obf: PwqxWxqghNum)
+  -- ivars --
+    +8    obQCtU                           -> _block                           @?
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[block                      block                                   ] -> block
+    -[initWithBlock:             initWithBlock:                          ] -> initWithBlock:
+
+### C4M0Manager   (obf: uOesrgHJDqk)
+  -- ivars --
+    +8    OPfESMhQ                         -> policies                         
+  -- methods --
+    +[shared                     shared                                  ] -> shared
+    -[CPStmJuJeIIrsCEGvzdciWFUQx CPStmJuJeIIrsCEGvzdciWFUQxCGKgRanlqUWblRMZXH] -> .cxx_destruct
+    -[init                       init                                    ] -> init
+    -[TaDDNSlantzkPCGdYBJ        TaDDNSlantzkPCGdYBJ                     ] -> loadDefaultPolicies
+    -[twfMLTdRphiv               twfMLTdRphiv                            ] -> loadPolicies
+
+### IGAPMemoryRange   (obf: rNkIpnEFzEvUWdx)
+  -- ivars --
+    +8    iNjzstPY                         -> _address                         Q
+    +16   NKkDB                            -> _size                            Q
+  -- methods --
+    -[address                    address                                 ] -> address
+    -[setSize:                   setSize:                                ] -> setSize:
+    -[size                       size                                    ] -> size
+
+### IGAPPatchedAddress   (obf: zGbWDsQPHwTLVJQuCA)
+  -- ivars --
+    +8    tGPlXJE                          -> _active                          B
+    +16   pIhagZaz                         -> _patcher                         @"IGAPMemoryPatcher"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[active                     active                                  ] -> active
+    -[RQTcfZYcxRt                RQTcfZYcxRt                             ] -> applyPatch
+    -[fcbndva                    fcbndva                                 ] -> patcher
+    -[iojpHLRfAA                 iojpHLRfAA                              ] -> revertPatch
+    -[setActive:                 setActive:                              ] -> setPatcher:
+
+### IGAPPatchedGroup   (obf: iWVqMWgVUhFuYUFv)
+  -- ivars --
+    +8    tGPlXJE                          -> _active                          B
+    +16   UsiSkkTy                         -> _patches                         @"NSArray"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[active                     active                                  ] -> active
+    -[RQTcfZYcxRt                RQTcfZYcxRt                             ] -> applyPatch  ?
+    -[cFEpbbM                    cFEpbbM                                 ] -> patches
+    -[iojpHLRfAA                 iojpHLRfAA                              ] -> revertPatch  ?
+    -[setActive:                 setActive:                              ] -> setActive:
+
+### IGExceptionHandlerManager   (obf: GsqnytcmFKQkBCUbmZonYiSgW)
+  -- ivars --
+    +8    DZReRcai                         -> registry                         
+  -- methods --
+    +[pPzEuoxKnXIJkcORwen        pPzEuoxKnXIJkcORwen                     ] -> enableSignalHandler
+    +[bnAYdCsppxnaQ              bnAYdCsppxnaQ                           ] -> signalHandler
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct  ?
+    -[init                       init                                    ] -> init
+
+### IGHookManager   (obf: oXgNbQjGDMJoX)
+  -- ivars --
+    +8    DZReRcai                         -> registry                         
+    +16   jpUJryDFayEjnBK                  -> factoryRegistry                  
+  -- methods --
+    +[FeWGctgnGVDRipHNXrfUjyJFYG FeWGctgnGVDRipHNXrfUjyJFYGIIJzkYrsuDBkULza] -> enableJITMode  ?
+    +[PRLxBvxLSYrWZgqjuDnOncqzqL PRLxBvxLSYrWZgqjuDnOncqzqLtQqjIREUCnMiswhDRLAWzaQyMKI] -> enableVIPMode
+    +[jqQtjuiSHcBfYUx            jqQtjuiSHcBfYUx                         ] -> initializeHooks
+    +[LUSmYzZgjZbAmZHjZUT        LUSmYzZgjZbAmZHjZUT                     ] -> initializeJailpatch
+    +[KARNZNGUkZZFDsbW           KARNZNGUkZZFDsbW                        ] -> initializeLogger
+    +[dQtEVHVYlsFqhOCnJFivrnwtxq dQtEVHVYlsFqhOCnJFivrnwtxqSdAervJ       ] -> registerHardwareBreakpointFactory
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[init                       init                                    ] -> init
+
+### IGObfuscationStrategy   (obf: dwBAqItpYRQywAMLqyrQI)
+  -- ivars --
+    +8    aKFFxWxvDD                       -> strategies                       
+  -- methods --
+    +[fsnZPec                    fsnZPec                                 ] -> default
+    +[aaioB                      aaioB                                   ] -> empty
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct  ?
+    -[init                       init                                    ] -> init
+
+### IGSecret   (obf: sEhDabJW)
+  -- ivars --
+    +8    UGrXkdsVyKHKN                    -> _freeWhenDone                    B
+    +16   RGmqXOF                          -> _secret                          ^{?=II[16C][0C]}
+  -- methods --
+    -[dealloc                    dealloc                                 ] -> dealloc
+    -[secret                     secret                                  ] -> secret
+
+### ImageRecord   (obf: ibnuqHNgLEs)
+  -- ivars --
+    +8    cRIFLB                           -> _index                           i
+    +16   WtHhP                            -> _path                            @"NSString"
+    +24   lOfdUxu                          -> _header                          r^{mach_header=IiiIIII}
+    +32   zOxaAi                           -> _slide                           q
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[header                     header                                  ] -> header
+    -[index                      index                                   ] -> index
+    -[path                       path                                    ] -> path
+    -[uILjV                      uILjV                                   ] -> slide
+
+### ImageRegistry   (obf: KnGiYjJqoAXLQ)
+  -- ivars --
+    +8    wVHuLuwZ                         -> _records                         @"NSMutableArray"
+    +16   cGzBTlFEH                        -> _mappings                        @"NSMutableDictionary"
+    +24   RmpvfrkNskR                      -> _blockQueue                      @"NSMutableArray"
+    +32   ROzCkOMXdkHYKJquR                -> _defaultImageName                @"NSString"
+    +40   KZOLGncHDBovR                    -> _defaultImage                    @"ImageRecord"
+  -- methods --
+    +[shared                     shared                                  ] -> shared
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[addImage:                  addImage:                               ] -> addImage:
+    -[ZjoIAeFUlPpG               ZjoIAeFUlPpG                            ] -> defaultImage
+    -[YRgMyqGHDUqvgWgV           YRgMyqGHDUqvgWgV                        ] -> defaultImageName
+    -[init                       init                                    ] -> init
+    -[ZwLeOyELAdrGGiprYk         ZwLeOyELAdrGGiprYk                      ] -> mainExecutableName
+    -[CYLXDYLFgE                 CYLXDYLFgE                              ] -> tweakImage
+
+### MotionBlurFilter   (obf: XIRtCUIRcoAJutsT)
+  -- ivars --
+    +72   cFlcebPaPjx                      -> _inputImage                      @"CIImage"
+    +80   BJNasdsHEhCu                     -> _inputRadius                     @"NSNumber"
+    +88   zAJcsGEPRnR                      -> _inputAngle                      @"NSNumber"
+    +96   ogOAridDoIf                      -> _numSamples                      @"NSNumber"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[YPsBVKZJMs                 YPsBVKZJMs                              ] -> inputAngle
+    -[IONZPabhnv                 IONZPabhnv                              ] -> inputImage
+    -[tXuuytArHIG                tXuuytArHIG                             ] -> inputRadius
+    -[EBzwtvUv                   EBzwtvUv                                ] -> myKernel
+    -[QbytppuxjG                 QbytppuxjG                              ] -> numSamples
+    -[outputImage                outputImage                             ] -> outputImage
+    -[setDefaults                setDefaults                             ] -> setDefaults
+
+### NSDictionary   (obf: NSDictionary)
+  -- methods --
+    -[stringForKey:              stringForKey:                           ] -> stringForKey:
+
+### NSMutableArray   (obf: NSMutableArray)
+
+### NSString   (obf: NSString)
+  -- methods --
+    -[bClLG                      bClLG                                   ] -> crc32
+
+### NgKeyboardTracker   (obf: DOZrqwdSSYGrEPHbh)
+  -- ivars --
+    +8    zWYXWxzHH                        -> _tracking                        B
+    +16   GlEajkuxuo                       -> _delegates                       @"NSMutableArray"
+    +24   aZFtg                            -> _lock                            @"NSRecursiveLock"
+    +32   zOlQvHjzcEaqnYRwKpmxGgLiI        -> _inputAccessoryViewHeight        d
+    +40   SprReaSKiuAwoAse                 -> _appearanceState                 i
+    +48   ATOLzXBeSiRSdbPpDh               -> _animationDuration               d
+    +56   ryXkKpykPHtmPSp                  -> _animationCurve                  q
+    +64   FwBVQAcMgLYtnilcd                -> _animationOptions                Q
+    +72   slRDhxiXhMI                      -> _beginFrame                      {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+    +104  rzkAvxAoy                        -> _endFrame                        {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+    +136  tVmcOmZXSFJAq                    -> _currentFrame                    {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+  -- methods --
+    +[ghRNuatzowNkA              ghRNuatzowNkA                           ] -> sharedTracker
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[animationCurve             animationCurve                          ] -> animationCurve
+    -[animationDuration          animationDuration                       ] -> animationDuration
+    -[UbhSobUaSJJRLwiQ           UbhSobUaSJJRLwiQ                        ] -> animationOptions
+    -[thrONRquOOftsXb            thrONRquOOftsXb                         ] -> appearanceState
+    -[pYSFJTKGQBxZgp             pYSFJTKGQBxZgp                          ] -> assertTracking
+    -[xrxXIrGbBJ                 xrxXIrGbBJ                              ] -> beginFrame
+    -[xaCSwZbcSBeLarhvScqiVUSlPY xaCSwZbcSBeLarhvScqiVUSlPYapDJHXPfUqacUMB] -> createPseudoInputAccessoryViewCoordinator
+    -[currentFrame               currentFrame                            ] -> currentFrame
+    -[dealloc                    dealloc                                 ] -> dealloc
+    -[description                description                             ] -> description
+    -[endFrame                   endFrame                                ] -> endFrame
+    -[xSuzVcrqkQTPtFQvULnSCS     xSuzVcrqkQTPtFQvULnSCS                  ] -> getInitialKeyboardInfo
+    -[FVTdnrAnLgdklwa            FVTdnrAnLgdklwa                         ] -> getKeyboardView
+    -[init                       init                                    ] -> init
+    -[DYfBinBzNtplyFtmH          DYfBinBzNtplyFtmH                       ] -> isKeyboardVisible
+    -[RxeSlWpimjRdGIXvWP         RxeSlWpimjRdGIXvWP                      ] -> notifyAllDelegates
+    -[removeDelegate:            removeDelegate:                         ] -> removeDelegate:
+    -[INlzUOmKaxfwKhqapgLmRI     INlzUOmKaxfwKhqapgLmRI                  ] -> removeInvalidDelegates
+    -[setAnimationCurve:         setAnimationCurve:                      ] -> setAnimationCurve:
+    -[start                      start                                   ] -> start
+    -[stop                       stop                                    ] -> stop
+
+### NgKeyboardTrackerDelegateWrapper   (obf: dXgAjeZhkTIaVJhpJUiNcSKGBaeWINQV)
+  -- ivars --
+    +8    pfIWDtZAcTmXXD                   -> _delegateFlags                   {?="didChangeAppearanceState"i"didUpdate"i}
+    +16   kJtXLDcVdfrh                     -> _weakTracker                     @"NgKeyboardTracker"
+    +24   EIYxMuPftFJyx                    -> _weakDelegate                    @"<NgKeyboardTrackerDelegate>"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[SnBjCEGtNijMeSRFIectfIrg   SnBjCEGtNijMeSRFIectfIrg                ] -> didChangeAppearanceState  ?
+    -[DGARzPNKF                  DGARzPNKF                               ] -> didUpdate  ?
+    -[isValid                    isValid                                 ] -> isValid
+    -[setDelegate:               setDelegate:                            ] -> setDelegate:
+    -[EsFATDhZSEon               EsFATDhZSEon                            ] -> weakDelegate
+    -[cvFDZyLkELe                cvFDZyLkELe                             ] -> weakTracker
+
+### NgPseudoInputAccessoryView   (obf: UxZSmTqnMViOaqHjmeiYCXpRGC)
+  -- ivars --
+    +8    pfIWDtZAcTmXXD                   -> _delegateFlags                   {?="keyboardFrameDidChange"i}
+    +16   rwJKxXK                          -> _height                          d
+    +24   hGuQfaeVHGtbDNPCX                -> _heightConstraint                @"NSLayoutConstraint"
+    +32   LuTPTyJcG                        -> _delegate                        @"<NgPseudoInputAccessoryViewDelegate>"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[dealloc                    dealloc                                 ] -> dealloc
+    -[delegate                   delegate                                ] -> delegate
+    -[didMoveToSuperview         didMoveToSuperview                      ] -> didMoveToSuperview
+    -[height                     height                                  ] -> height
+    -[observeValueForKeyPath:ofO observeValueForKeyPath:ofObject:change:context:] -> observeValueForKeyPath:ofObject:change:context:
+    -[epPnGpQERfagqChROBFR       epPnGpQERfagqChROBFR                    ] -> selectorForSuperview
+    -[setDelegate:               setDelegate:                            ] -> setDelegate:
+    -[setHeight:                 setHeight:                              ] -> setHeight:
+    -[willMoveToSuperview:       willMoveToSuperview:                    ] -> willMoveToSuperview:
+
+### NgPseudoInputAccessoryViewCoordinator   (obf: bQEPkNKZrfinvdXEenAUxBWcXwPSnoDVYAooq)
+  -- ivars --
+    +8    pfIWDtZAcTmXXD                   -> _delegateFlags                   {?="didSetHeight"i"keyboardFrameDidChange"i}
+    +16   KKIjWUTjXBQvJslNSlsmh            -> _weakTrackedResponder            @"UIResponder"
+    +24   zWYXWxzHH                        -> _tracking                        B
+    +32   LuTPTyJcG                        -> _delegate                        @"<NgPseudoInputAccessoryViewCoordinatorDelegate>"
+    +40   hbgjYwpmmFbSeuRoADGekPpfn        -> _pseudoInputAccessoryView        @"UIView"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[cDgMV                      cDgMV                                   ] -> _init
+    -[dealloc                    dealloc                                 ] -> dealloc
+    -[isActive                   isActive                                ] -> isActive
+    -[REYIyCJVyCpdmwRhgMYhRTvJ   REYIyCJVyCpdmwRhgMYhRTvJ                ] -> pseudoInputAccessoryView
+    -[IMKcGeoighiIlIBfaiIeAkMWbX IMKcGeoighiIlIBfaiIeAkMWbXEuEV          ] -> pseudoInputAccessoryViewHeight
+    -[setDelegate:               setDelegate:                            ] -> setDelegate:
+
+### OnLoadHandler   (obf: UPcXQdPajMLAq)
+  -- ivars --
+    +8    obQCtU                           -> _block                           @?
+    +16   eJIyBjVEmg                       -> _imageName                       @"NSString"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[hJgUqqjLw                  hJgUqqjLw                               ] -> imageName
+
+### RSAManager   (obf: yigxlOJgUT)
+  -- ivars --
+    +8    publicKey                        -> publicKey                        ^{__SecKey=}
+    +16   RZHCkCXutQ                       -> privateKey                       ^{__SecKey=}
+    +24   NpOdScENF                        -> publicTag                        @"NSData"
+    +32   VgbCVUMpFx                       -> privateTag                       @"NSData"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[PrFVZCjWEmWCBJTo           PrFVZCjWEmWCBJTo                        ] -> getPrivateKeyRef
+    -[xRgLBZNHVDXgCSH            xRgLBZNHVDXgCSH                         ] -> getPublicKeyRef
+    -[init                       init                                    ] -> init
+    -[shouldAutorotateToInterfac shouldAutorotateToInterfaceOrientation: ] -> shouldAutorotateToInterfaceOrientation:
+    -[hlhJVOlStdNgCRIvaBNXcWWpbM hlhJVOlStdNgCRIvaBNXcWWpbMBiXAnDGTjmj   ] -> testAsymmetricEncryptionAndDecryption
+
+### SCLAlertViewBuilder__WithFluent   (obf: tPLmKjHjNfsqCoqLHda)
+  -- methods --
+    -[init                       init                                    ] -> init
+
+### SwipeGestureRecognizer   (obf: cshnwcKmnoqOAranTPqDoQ)
+  -- ivars --
+    +8    snTdEU                           -> _timer                           @"NSTimer"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[setState:                  setState:                               ] -> setState:
+    -[touchesBegan:withEvent:    touchesBegan:withEvent:                 ] -> touchesBegan:withEvent:
+
+### UIBetterScrollView   (obf: kJnmnKXnNJullpAILO)
+  -- methods --
+    -[hitTest:withEvent:         hitTest:withEvent:                      ] -> hitTest:withEvent:
+
+### UIColor   (obf: UIColor)
+  -- methods --
+    -[YVdZnbTXI                  YVdZnbTXI                               ] -> bitDarker
+    -[IkowqeMLJg                 IkowqeMLJg                              ] -> bitLighter
+    -[ziFTJxVgha                 ziFTJxVgha                              ] -> complement
+    -[XUjtZq                     XUjtZq                                  ] -> darker
+    -[inverse                    inverse                                 ] -> inverse
+    -[Xfzujt                     Xfzujt                                  ] -> isDark
+    -[WbZHUsk                    WbZHUsk                                 ] -> lighter
+    -[DgdiVSjhudwAA              DgdiVSjhudwAA                           ] -> readableColor
+
+### UIKeySlider   (obf: JXskIouzzbl)
+  -- ivars --
+    +8    GdjVgkLJRS                       -> stepSlider                       B
+    +16   mYKwfXPnMq                       -> featureKey                       @"NSString"
+    +24   pmhWDpUQeit                      -> _identifier                      @"NSString"
+    +32   eBIHcEHnMSvFJ                    -> _currentState                    Q
+    +40   YnaBXpwKFEQmPDz                  -> _stickyDelegate                  @"<APStickyTextFieldDelegate>"
+    +48   amIkQrfzEjBStMCQlMpNRaKrGSbct    -> _stickyTextFieldInputDelegate    @"<APStickyTextFieldInputDelegate>"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[beginTrackingWithTouch:wit beginTrackingWithTouch:withEvent:       ] -> beginTrackingWithTouch:withEvent:
+    -[currentState               currentState                            ] -> currentState
+    -[drawRect:                  drawRect:                               ] -> drawRect:
+    -[mYKwfXPnMq                 mYKwfXPnMq                              ] -> featureKey
+    -[identifier                 identifier                              ] -> identifier
+    -[pointInside:withEvent:     pointInside:withEvent:                  ] -> pointInside:withEvent:
+    -[setCurrentState:           setCurrentState:                        ] -> setCurrentState:
+    -[setIdentifier:             setIdentifier:                          ] -> setIdentifier:
+    -[setText:                   setText:                                ] -> setText:
+    -[GdjVgkLJRS                 GdjVgkLJRS                              ] -> stepSlider
+    -[vxECFgXmSIUzwU             vxECFgXmSIUzwU                          ] -> stickyDelegate
+    -[IINpfvchoOBKxEUroLSzuNgsxW IINpfvchoOBKxEUroLSzuNgsxWWE            ] -> stickyTextFieldInputDelegate
+    -[text                       text                                    ] -> text
+    -[type                       type                                    ] -> type
+
+### UIKeyTextField   (obf: MlXUaUwCOKbqpN)
+  -- ivars --
+    +32   pmhWDpUQeit                      -> _identifier                      @"NSString"
+    +40   eBIHcEHnMSvFJ                    -> _currentState                    Q
+    +48   PwjmLM                           -> _lines                           @"NSArray"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[currentState               currentState                            ] -> currentState
+    -[mYKwfXPnMq                 mYKwfXPnMq                              ] -> featureKey
+    -[identifier                 identifier                              ] -> identifier
+    -[layoutSubviews             layoutSubviews                          ] -> layoutSubviews
+    -[TxcsB                      TxcsB                                   ] -> lines
+    -[setCurrentState:           setCurrentState:                        ] -> setCurrentState:
+    -[setIdentifier:             setIdentifier:                          ] -> setIdentifier:
+    -[type                       type                                    ] -> type
+
+### UIView   (obf: UIView)
+  -- methods --
+    -[KWRKRWFPtpDkd              KWRKRWFPtpDkd                           ] -> ahk_blurLayer
+    -[DcJHmvhvBHjPKpt            DcJHmvhvBHjPKpt                         ] -> ahk_displayLink
+    -[gJXpTHINNCZkPWCS           gJXpTHINNCZkPWCS                        ] -> ahk_lastPosition
+    -[EtfmNnGkfYjt               EtfmNnGkfYjt                            ] -> ahk_snapshot
+    -[VvaqiIUgcuX                VvaqiIUgcuX                             ] -> disableBlur
+    -[qDlledlLwAyfjfdQ           qDlledlLwAyfjfdQ                        ] -> startDisplayLink
+
+### UIViewSwitcher   (obf: uvwWnSMcjdeLEL)
+  -- ivars --
+    +8    pexbQFQZYXWjVH                   -> checkMarkLayer                   @"CAShapeLayer"
+    +16   aJnSvRVDrdKQv                    -> checkMarkPath                    @"UIBezierPath"
+    +24   shape                            -> shape                            @"CAShapeLayer"
+    +32   fNqtRvkaTBs                      -> colorNormal                      @"UIColor"
+    +40   gMWpmXDTOAYUk                    -> colorSelected                    @"UIColor"
+    +48   size                             -> size                             d
+    +56   aOWoq                            -> _isOn                            B
+    +57   EHoUdrSgTrTI                     -> _isAnimating                     B
+    +58   XkMpEoidkGDnEQj                  -> _showsCheckmark                  B
+    +64   mYKwfXPnMq                       -> featureKey                       @"NSString"
+    +72   pmhWDpUQeit                      -> _identifier                      @"NSString"
+    +80   eBIHcEHnMSvFJ                    -> _currentState                    Q
+    +88   gcnxtGcwDASbsvTC                 -> _percentageLabel                 @"UILabel"
+    +96   DzMRHCBPnaKvAyKE                 -> _labelTapGesture                 @"UITapGestureRecognizer"
+  -- methods --
+    -[bdphuuVVdAPVK              bdphuuVVdAPVK                           ] -> .cxx_destruct
+    -[FDSOFXLqjOSGpfYl           FDSOFXLqjOSGpfYl                        ] -> animateCheckmark
+    -[animationDidStart:         animationDidStart:                      ] -> animationDidStart:
+    -[animationDidStop:finished: animationDidStop:finished:              ] -> animationDidStop:finished:
+    -[currentState               currentState                            ] -> currentState
+    -[dealloc                    dealloc                                 ] -> dealloc
+    -[didMoveToSuperview         didMoveToSuperview                      ] -> didMoveToSuperview
+    -[YximZHyBvtgFE              YximZHyBvtgFE                           ] -> drawCheckMark
+    -[HQEnpMKhxLOJWHjnD          HQEnpMKhxLOJWHjnD                       ] -> ensureLayerExists
+    -[mYKwfXPnMq                 mYKwfXPnMq                              ] -> featureKey
+    -[gestureRecognizer:shouldRe gestureRecognizer:shouldReceiveTouch:   ] -> gestureRecognizer:shouldReceiveTouch:
+    -[identifier                 identifier                              ] -> identifier
+    -[isAnimating                isAnimating                             ] -> isAnimating
+    -[isOn                       isOn                                    ] -> isOn
+    -[GtlXXbmtPuoyNaP            GtlXXbmtPuoyNaP                         ] -> labelTapGesture
+    -[layoutSubviews             layoutSubviews                          ] -> layoutSubviews
+    -[oDlvzsSLyNkyMjW            oDlvzsSLyNkyMjW                         ] -> percentageLabel
+    -[setCurrentState:           setCurrentState:                        ] -> setCurrentState:
+    -[setIdentifier:             setIdentifier:                          ] -> setIdentifier:  ?
+    -[wDVtrdVDAJQgKAhDhewe       wDVtrdVDAJQgKAhDhewe                    ] -> setUpPercentageLabel
+    -[MVRShKgAAEK                MVRShKgAAEK                             ] -> setUpSlider
+    -[WfUQjBymMhPNks             WfUQjBymMhPNks                          ] -> showsCheckmark
+    -[svpjtuZdRPhonUJyVsiyXjwo   svpjtuZdRPhonUJyVsiyXjwo                ] -> subscribeToNotifications
+    -[type                       type                                    ] -> type
