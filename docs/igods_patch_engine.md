@@ -75,10 +75,27 @@ vm_protect(task, region, size, 0, cur_prot);        // restore protection
   writable.
 - `sub_91D258`: `mach_vm_write(mach_task_self_, address, data, size)`.
 
-`APColorModifier`'s applier runs the sequence **three times** with three
-`void (*)(vm_address_t, id, id)` callbacks — one StaticInlineHook installs
-three writes: (a) the call-site redirect, (b) the trampoline body, (c) the
-saved original bytes.
+`+[APColorModifier BsfowpyFwNjJVAWestDJX]` is **page-batched**: it groups
+the patch records by page, reads each target page whole into a
+`getpagesize()` scratch buffer, splices in every patch that lands on that
+page, then writes the page back. A record that crosses a page boundary is
+split across two consecutive page writes. The three `vm_write` blocks
+visible in the decompilation are the **three flush sites** (new-page
+flush, page-straddle flush, final flush) — not three semantic writes.
+
+Each flush goes through a 3-way switch:
+1. **capture** — if a collector array is registered in
+   `[[NSThread currentThread] threadDictionary]`, the `{addr,data}` pair
+   is recorded into it and memory is left untouched (dry-run / observer).
+2. **MSHookMemory** — `+[APColorModifier supportMsHookMemory]` returns
+   `0` in this build, so this branch is dead.
+3. **direct** — the `mach_vm_region → vm_protect → vm_write → restore`
+   sequence above.
+
+`sub_BA74` / `sub_1097C` are the single-record install / restore
+appliers: `sub_BA74` decrypts `patchData`+`address` and writes the hook
+bytes; `sub_1097C` decrypts `address`+`originalData` and writes the saved
+original bytes back (un-hook).
 
 ### Patch records
 Targets are stored as encrypted EncStr records (see `igods_RE.md` §2):
@@ -107,6 +124,29 @@ ADDR = handler address. cat-1/cat-2 → need the server-delivered keys.
 "Custom relocation" = exactly this: code/pointers injected into Mach-O
 **padding caves** (BRK slack, LC slack) with **zero file growth**, then
 finished at runtime by the dylib's Mach-VM patch engine.
+
+---
+
+## 4. Reconstruction
+
+[`recon/igods_static_inline_hook.c`](../recon/igods_static_inline_hook.c)
+is a clean-room C reconstruction of the runtime engine, rebuilt from the
+Hex-Rays pseudocode. It covers:
+
+| Section | Reconstructs |
+|---|---|
+| `igsecret_decode` | `sub_14DA4` + `IGSecret_decrypt` — EncStr decrypt, hex-text unpack, endian-group swap |
+| `igods_vm_write_region` | the `mach_vm_region → vm_protect(R\|W\|COPY) → vm_write → restore` primitive |
+| `igods_mach_vm_write` | `sub_91D258` — the Swift-side `mach_vm_write` wrapper |
+| `igods_apply_region` | the capture / MSHookMemory / direct 3-way flush switch |
+| `igods_apply_patches` | `+[APColorModifier BsfowpyFwNjJVAWestDJX]` — page-batched applier |
+| `igods_hook_install` / `igods_hook_restore` | `sub_BA74` / `sub_1097C` — single-record install / restore |
+| `emit_redirect` / `igods_arm_redirect` | arm64 `ADRP/LDR/BR` redirect codegen + slot arming |
+
+`emit_redirect` reproduces the exact baked trampoline: encoding it for
+`cave = 0x101D3E754`, `slot = 0x102BB6778` yields the instruction words
+`0x900073D1 / 0xF943BE31 / 0xD61F0220` — i.e. the little-endian bytes
+`d1 73 00 90 / 31 be 43 f9 / 20 02 1f d6`, byte-identical to §1b.
 
 ---
 

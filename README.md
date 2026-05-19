@@ -21,6 +21,12 @@ included in this repo.
   commands, runtime-filled redirect slot) and the dylib's Mach-VM patch
   appliers (`mach_vm_region → vm_protect(R|W|COPY) → vm_write → restore`).
 
+### recon/
+Clean-room reconstructions rebuilt from the decompiled pseudocode.
+- [`igods_static_inline_hook.c`](recon/igods_static_inline_hook.c) — the
+  runtime patch engine (EncStr decrypt, the Mach-VM write primitive, the
+  page-batched applier, install/restore, arm64 redirect codegen).
+
 ### maps/
 Obfuscated → real-name mappings (recovered by structural fingerprint
 matching `SimCityBuildIt.dylib` against the unobfuscated Homescapes build).
