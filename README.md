@@ -16,6 +16,10 @@ included in this repo.
   system, key-address reference.
 - [`igods_network_protocol.md`](docs/igods_network_protocol.md) — the two
   network channels, endpoints, request/response structures, headers.
+- [`igods_patch_engine.md`](docs/igods_patch_engine.md) — cave-injection
+  patch engine: static in-place IPA patch (BRK-cave trampoline, +2 load
+  commands, runtime-filled redirect slot) and the dylib's Mach-VM patch
+  appliers (`mach_vm_region → vm_protect(R|W|COPY) → vm_write → restore`).
 
 ### maps/
 Obfuscated → real-name mappings (recovered by structural fingerprint
